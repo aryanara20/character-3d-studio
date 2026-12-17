@@ -1,0 +1,5 @@
+name: "character_3d_studio"
+title: "Character 3D Studio"
+description: "Generate 3D mascot / explainer characters (26 Nusantara-first costume presets, 89 items, 7 poses, 7 expressions) as GLB + recipe JSON with Rama's Character Studio and its MIT zero-dependency MCP server. Use when a video, sticker set, game, or thumbnail needs an Indonesian explainer mascot."
+category: "Game development"
+include_in_prompt: true

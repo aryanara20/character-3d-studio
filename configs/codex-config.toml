@@ -1,0 +1,9 @@
+# Append to ~/.codex/config.toml (all projects)
+# or <repo>/.codex/config.toml (trusted projects only)
+[mcp_servers.charstudio]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/character-3d-studio/mcp/charstudio-mcp-server.mjs"]
+cwd = "/ABSOLUTE/PATH/TO/your-project"
+
+[mcp_servers.charstudio.env]
+CHARSTUDIO_OUTPUT_DIR = "/ABSOLUTE/PATH/TO/your-project/charstudio-output"

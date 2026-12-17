@@ -1,0 +1,77 @@
+{
+  "preset": "",
+  "pose": "berlari",
+  "expr": "kaget",
+  "equipped": {
+    "baju": "jas_hujan",
+    "luaran": "",
+    "bawahan": "celana_kargo",
+    "sepatu": "boots",
+    "topi": "helm_ojol",
+    "kacamata": "",
+    "masker": "masker_kain",
+    "tas": "box_kurir",
+    "leher": "",
+    "tangan_kanan": "payung",
+    "tangan_kiri": "kardus"
+  },
+  "colors": {
+    "baju": "#2563eb",
+    "tangan_kanan": "#e11d48"
+  },
+  "manpu": [
+    "keringat"
+  ],
+  "bubbleText": "Paketnya basah!",
+  "calibration": {
+    "topi": {
+      "x": 0,
+      "y": 0.02,
+      "z": 0,
+      "r": -5,
+      "s": 1.05
+    },
+    "kacamata": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "masker": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "leher": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tas": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tangan_kanan": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tangan_kiri": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    }
+  }
+}

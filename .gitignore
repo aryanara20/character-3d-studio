@@ -1,0 +1,4 @@
+node_modules/
+charstudio-output/
+*.log
+.DS_Store

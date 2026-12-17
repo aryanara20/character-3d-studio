@@ -1,0 +1,51 @@
+{
+  "name": "character-3d-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Character Studio — 3D Mascot & Explainer Character Generator with a zero-dependency MCP server (26 costume presets, 89 items) for Muse, Hermes, Claude Code, Claude Desktop, and Codex.",
+  "license": "MIT",
+  "author": "Rama Nararya Anuraga (SAVOSARENTEAM)",
+  "homepage": "https://github.com/aryanara20/character-3d-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aryanara20/character-3d-studio.git"
+  },
+  "bin": {
+    "charstudio-mcp-server": "mcp/charstudio-mcp-server.mjs"
+  },
+  "main": "mcp/charstudio-mcp-server.mjs",
+  "files": [
+    "index.html",
+    "mcp",
+    "configs",
+    "skill",
+    "examples",
+    "docs",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node mcp/charstudio-mcp-server.mjs",
+    "check": "node --check mcp/charstudio-mcp-server.mjs",
+    "test": "node tests/test-server.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "character-generator",
+    "mascot",
+    "glb",
+    "gltf",
+    "procedural",
+    "three-js",
+    "claude-code",
+    "codex",
+    "hermes",
+    "muse"
+  ],
+  "dependencies": {}
+}

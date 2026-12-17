@@ -1,0 +1,72 @@
+{
+  "preset": "penjual_bakso",
+  "pose": "ramah_melambai",
+  "expr": "senang",
+  "equipped": {
+    "baju": "kaos",
+    "luaran": "",
+    "bawahan": "jeans",
+    "sepatu": "sandal",
+    "topi": "peci",
+    "kacamata": "",
+    "masker": "kumis",
+    "tas": "tas_pinggang",
+    "leher": "handuk",
+    "tangan_kanan": "mangkok_bakso",
+    "tangan_kiri": ""
+  },
+  "colors": {},
+  "manpu": [],
+  "bubbleText": "Bakso hangat!",
+  "calibration": {
+    "topi": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "kacamata": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "masker": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "leher": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tas": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tangan_kanan": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    },
+    "tangan_kiri": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "s": 1
+    }
+  }
+}

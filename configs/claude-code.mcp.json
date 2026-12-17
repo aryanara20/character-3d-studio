@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "charstudio": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/character-3d-studio/mcp/charstudio-mcp-server.mjs"
+      ],
+      "env": {
+        "CHARSTUDIO_OUTPUT_DIR": "/ABSOLUTE/PATH/TO/your-project/charstudio-output"
+      }
+    }
+  }
+}
